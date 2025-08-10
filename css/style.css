@@ -1,0 +1,89 @@
+.layout {
+  overflow: hidden;
+  background-color: lavender;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid rgb(110, 110, 183);
+  text-align: center;
+}
+
+.layout__left {
+  float: left;
+  width: 100px;
+  height: 100px;
+  margin-right: 10px;
+  background-color: mistyrose;
+  border: 1px solid rosybrown;
+  text-align: center;
+  line-height: 100px;
+}
+
+.layout__right {
+  float: right;
+  width: 100px;
+  height: 100px;
+  margin-left: 10px;
+  background-color: lightpink;
+  border: 1px solid mediumvioletred;
+  text-align: center;
+  line-height: 100px;
+}
+
+.right-group {
+  float: right;
+}
+
+.right-group__tall {
+  float: left;
+  width: 100px;
+  height: 212px;
+  background-color: lightpink;
+  border: 1px solid mediumvioletred;
+  text-align: center;
+  line-height: 200px;
+  margin-right: 10px;
+}
+
+.right-group__sub {
+  float: left;
+}
+
+.right-group__sub-item {
+  width: 100px;
+  height: 100px;
+  background-color: lightpink;
+  border: 1px solid mediumvioletred;
+  text-align: center;
+  line-height: 100px;
+  margin-bottom: 10px;
+}
+
+.center-group {
+  width: 220px;
+  margin: 0 auto;
+}
+
+.center-group__tall {
+  float: left;
+  width: 100px;
+  height: 212px;
+  background-color: mistyrose;
+  border: 1px solid rosybrown;
+  text-align: center;
+  line-height: 200px;
+  margin-right: 10px;
+}
+
+.center-group__sub {
+  float: right;
+}
+
+.center-group__sub-item {
+  width: 100px;
+  height: 100px;
+  background-color: lightpink;
+  border: 1px solid mediumvioletred;
+  text-align: center;
+  line-height: 100px;
+  margin-bottom: 10px;
+}
